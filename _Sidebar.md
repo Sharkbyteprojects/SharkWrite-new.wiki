@@ -1,0 +1,1 @@
+#### [Useable JS Tools](https://gist.github.com/Sharkbyteprojects/d40cee9c0300712ac57eba8ab6464d35)
